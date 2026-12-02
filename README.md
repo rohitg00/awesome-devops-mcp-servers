@@ -370,6 +370,7 @@ Tools for persistent memory, context management, and knowledge retention for AI 
 ### 💰 API Cost Management
 Tools for tracking and comparing model/API pricing for AI-agent workloads.
 - [benbencodes/llm-prices](https://github.com/benbencodes/llm-prices) 🐍 🏠 - Zero-dependency Python CLI, library, and MCP server for calculating and comparing LLM API costs across major providers.
+- [m2mfreedom/freedom-m2m-mcp-server](https://github.com/m2mfreedom/freedom-m2m-mcp-server) 📇 ☁️ - Pay-per-call HTTP 402 M2M Gateway & Remote MCP server (`https://m2mfreedom.com/mcp`, 92 tools) eliminating fixed SaaS API subscriptions: 120B LLM routing, stealth scraping, isolated Python AST sandbox, persistent K/V agent memory, and B2B domain enrichment settled atomically via x402 USDC or Lightning L402.
 
 ## Frameworks
 
@@ -387,3 +388,4 @@ Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
