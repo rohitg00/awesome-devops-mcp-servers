@@ -235,6 +235,7 @@ Full coding agents that enable LLMs to read, edit, and execute code and solve ge
 
 ### 🔗 Aggregators
 Servers for accessing many apps and tools through a single MCP server.
+- [Strategiumfinancepartner/AgentNexus](https://github.com/Strategiumfinancepartner/AgentNexus) 📇 ☁️ - Live MCP discovery, health monitoring, and schema verification registry for autonomous AI agents.
 
 - [askbudi/roundtable](https://github.com/askbudi/roundtable) 🐍 🏠 - Zero-configuration MCP server that unifies multiple AI coding assistants (Codex, Claude Code, Cursor, Gemini) through intelligent auto-discovery and standardized interface.
 - [Composiohq/Rube](https://github.com/composiohq/rube) - Rube is an MCP server built on the Composio integration platform. It connects your AI tools to 500+ apps.
