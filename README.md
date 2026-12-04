@@ -174,6 +174,8 @@ MCP servers for security operations, vulnerability scanning, and threat detectio
 - [IgorGanapolsky/ThumbGate](https://github.com/IgorGanapolsky/ThumbGate) 📇 🏠 - Pre-action gates for AI coding agents, blocking risky or repeated mistakes before they affect code or systems.
 - [matthiastjong/shellgate](https://github.com/matthiastjong/shellgate) 📇 ☁️/🏠 - Self-hosted secure gateway for AI agents with scoped tokens, credential injection, human review, SSH execution, and audit trails.
 
+- [AndrewDryga/emisar](https://github.com/AndrewDryga/emisar) 🎖️ 🏎️ ☁️/🏠 - Exposes scoped infrastructure tools to AI assistants through self-hosted runners, with policy enforcement, human approvals, and audit logs.
+
 ## CI/CD & DevOps Pipelines
 
 ### 🔄 Continuous Integration
