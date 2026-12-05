@@ -173,7 +173,7 @@ MCP servers for security operations, vulnerability scanning, and threat detectio
 - [ExposureGuard/exposureguard-mcp](https://github.com/ExposureGuard/exposureguard-mcp) 🐍 ☁️ 🍎 🪟 🐧 - Domain security scanning MCP server for SPF, DMARC, SSL, headers, DNSSEC, and open-port checks with remediation guidance.
 - [IgorGanapolsky/ThumbGate](https://github.com/IgorGanapolsky/ThumbGate) 📇 🏠 - Pre-action gates for AI coding agents, blocking risky or repeated mistakes before they affect code or systems.
 - [matthiastjong/shellgate](https://github.com/matthiastjong/shellgate) 📇 ☁️/🏠 - Self-hosted secure gateway for AI agents with scoped tokens, credential injection, human review, SSH execution, and audit trails.
-- [PabloIan92/mcp-supabase-rls-auditor](https://github.com/PabloIan92/mcp-supabase-rls-auditor) 🐍 ☁️ 🏠 - Static security auditor for Supabase projects over Streamable HTTP MCP: detects missing RLS policies, unsafe `SECURITY DEFINER` functions, orphaned RPC calls, and exposed service-role secrets.
+- [PabloIan92/mcp-supabase-rls-auditor](https://github.com/PabloIan92/mcp-supabase-rls-auditor) 🐍 ☁️ 🏠 - Static security auditor for Supabase projects over Streamable HTTP MCP: detects disabled RLS, overly permissive policies, unsafe `SECURITY DEFINER` functions, orphaned RPC calls, and exposed service-role secrets.
 - [PabloIan92/mcp-isp-network-auditor](https://github.com/PabloIan92/mcp-isp-network-auditor) 📇 ☁️ 🏠 - Deterministic RouterOS firewall/security auditor, IPv4 subnet planner, and self-hosting ROI calculator for network operators over Streamable HTTP MCP.
 
 ## CI/CD & DevOps Pipelines
@@ -185,7 +185,7 @@ Tools for automating the integration of code changes and running tests.
 - [Tiberriver256/mcp-server-github-actions](https://github.com/Tiberriver256/mcp-server-github-actions) 📇 ☁️ - MCP server for interacting with GitHub Actions workflows, enabling AI assistants to manage CI/CD pipelines.
 - [lobehub/mcp-hello-world](https://github.com/lobehub/mcp-hello-world) 📇 ☁️ - A simple Hello World MCP server for CI/CD test.
 - [ratamaha-git/n8n-mcp](https://github.com/ratamaha-git/n8n-mcp) 📇 🏠 - MCP server for authoring n8n workflows: scaffolds custom node TypeScript skeletons, generates valid workflow JSON from natural-language descriptions, and lints workflows for deprecated node types, missing `typeVersion`, and broken connections. Ships with a Claude Code skill.
-- [PabloIan92/mcp-n8n-reliability-auditor](https://github.com/PabloIan92/mcp-n8n-reliability-auditor) 📇 ☁️ 🏠 - Deterministic reliability auditor for n8n workflow JSON over Streamable HTTP MCP: detects missing retry-on-fail, webhooks without DLQ/idempotency, hardcoded secrets, infinite loops, and missing error triggers.
+- [PabloIan92/mcp-n8n-reliability-auditor](https://github.com/PabloIan92/mcp-n8n-reliability-auditor) 📇 ☁️ 🏠 - Deterministic reliability auditor for n8n workflow JSON over Streamable HTTP MCP: detects missing retry-on-fail, webhooks without DLQ/idempotency, hardcoded secrets, self-loops/cycles in workflow connections, and missing error triggers.
 
 ### 📱 Mobile CI/CD
 Tools specifically designed for mobile application CI/CD pipelines.
