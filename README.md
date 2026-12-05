@@ -370,6 +370,7 @@ Tools for persistent memory, context management, and knowledge retention for AI 
 ### 💰 API Cost Management
 Tools for tracking and comparing model/API pricing for AI-agent workloads.
 - [benbencodes/llm-prices](https://github.com/benbencodes/llm-prices) 🐍 🏠 - Zero-dependency Python CLI, library, and MCP server for calculating and comparing LLM API costs across major providers.
+- [rodrigo-orzari/ccc-mcp-server](https://github.com/rodrigo-orzari/ccc-mcp-server) 📇 ☁️ - MCP server for comparing cloud pricing across 33 providers and 13 categories (compute, databases, AI models, storage, and more), FOCUS-normalized: pricing lookups, AI model search, workload architecture estimates, and datacenter compliance.
 
 ## Frameworks
 
