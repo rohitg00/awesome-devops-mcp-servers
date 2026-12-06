@@ -296,6 +296,7 @@ Tools for analyzing and managing project dependencies across build systems.
 - [lunacompsia-oss/mcp-server-deps](https://github.com/lunacompsia-oss/mcp-server-deps) 📇 ☁️ 🏠 🍎 🪟 🐧 - Analyze dependency trees, check for vulnerabilities via OSV.dev, and audit outdated packages across npm, PyPI, and crates.io.
 - [lunacompsia-oss/mcp-server-license](https://github.com/lunacompsia-oss/mcp-server-license) 📇 ☁️ 🏠 🍎 🪟 🐧 - Check license types, SPDX compliance, compatibility matrices, and risk classification for open-source dependencies.
 - [tersePrompts/jarp-mcp](https://github.com/tersePrompts/jarp-mcp) 📇 ☕ 🏠 - Java Archive Reader Protocol - MCP server that gives AI agents X-ray vision into compiled Java code. Enables decompiling and analyzing Java classes directly from Maven/Gradle dependencies using bundled CFR decompiler with zero-setup installation.
+- [lrnzsp/globalvisions-agent-data-mcp](https://github.com/lrnzsp/globalvisions-agent-data-mcp) 🐍 ☁️ 🏠 🍎 🪟 🐧 - Check package CVEs via OSV.dev for EU Cyber Resilience Act (CRA) compliance and classify EU AI Act risk tiers, alongside live SEC EDGAR, EU TED, US Federal Register, and financial data tools.
 
 ## Monitoring & Observability
 
