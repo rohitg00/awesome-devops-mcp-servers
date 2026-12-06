@@ -213,6 +213,7 @@ Tools for testing, fault injection, and resilience validation.
 - [rog0x/mcp-testing-tools](https://github.com/rog0x/mcp-testing-tools) 📇 🏠 - Unit test generation, coverage analysis, test planning, fixture generation, and mutation testing suggestions.
 - [rog0x/mcp-perf-tools](https://github.com/rog0x/mcp-perf-tools) 📇 🏠 - Benchmarking, profiling, memory analysis, CPU analysis, and load testing.
 - [rog0x/mcp-log-tools](https://github.com/rog0x/mcp-log-tools) 📇 🏠 - Log parsing, pattern detection, error extraction, log statistics, and anomaly detection.
+- [vohux-dev/verdictui-plugin](https://github.com/vohux-dev/verdictui-plugin) 🎖️ 📇 🏠 🍎 - Deterministic UI verification engine and 30-tool MCP server (with companion `vohux-dev/verdictui-action` CI gate) auditing SwiftUI, AppKit, live macOS apps, and Chrome CDP web pages against 12 geometric and WCAG 2.1 layout rules.
 
 ### 🤖 Coding Agents
 Full coding agents that enable LLMs to read, edit, and execute code and solve general programming tasks completely autonomously.
