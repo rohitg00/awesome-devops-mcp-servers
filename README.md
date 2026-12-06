@@ -117,6 +117,7 @@ Run commands, capture output and otherwise interact with shells and command line
 - [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) 📇 🏠 🍎 🪟 🐧 - A swiss-army-knife that can manage/execute programs and read/write/search/edit code and text files.
 - [YawLabs/tailscale-mcp](https://github.com/YawLabs/tailscale-mcp) 📇 ☁️ — Manage Tailscale tailnets with 52 tools for devices, ACL policies, DNS, auth keys, users, webhooks, and audit logs.
 - [nylas/cli](https://github.com/nylas/cli) 🏎️ ☁️ 🍎 🪟 🐧 - Email, calendar, contacts, webhook, timezone, and OTP command-line tool with built-in MCP server support.
+- [vohux-dev/fleetrunner-plugin](https://github.com/vohux-dev/fleetrunner-plugin) 🎖️ 📇 🏠 🍎 - Native macOS background job scheduler and firewall with 15 stdio MCP tools (`propose_job`, `tail_logs`, `job_status`, `request_owner_approval`), Ed25519/SHA-256 Touch ID approval ledger, crash-loop protection, and Keychain-bound secrets.
 
 ### 🔄 Version Control
 Interact with Git repositories and version control platforms. Enables repository management, code analysis, pull request handling, issue tracking, and other version control operations through standardized APIs.
