@@ -370,7 +370,7 @@ Tools for persistent memory, context management, and knowledge retention for AI 
 ### 💰 API Cost Management
 Tools for tracking and comparing model/API pricing for AI-agent workloads.
 - [benbencodes/llm-prices](https://github.com/benbencodes/llm-prices) 🐍 🏠 - Zero-dependency Python CLI, library, and MCP server for calculating and comparing LLM API costs across major providers.
-- [xgbtxy/cf-x402-mcp](https://github.com/xgbtxy/cf-x402-mcp) 📇 ☁️ - Stateless Streamable-HTTP MCP server on Cloudflare Workers with x402 Base-USDC pay-per-call tools (`llm_cost_router` for 12 LLM APIs & 80/20 hybrid routing, `ci_log_sieve`, `repo_sec_triage`, and `web_md_distill`, plus free `sample: true` previews).
+- [xgbtxy/cf-x402-mcp](https://github.com/xgbtxy/cf-x402-mcp) 📇 ☁️ - Stateless Streamable-HTTP MCP server on Cloudflare Workers with x402 Base-USDC pay-per-call tools (`llm_cost_router` for comparing 12 models across seven providers & estimating 80/20 hybrid savings, `ci_log_sieve`, `repo_sec_triage`, and `web_md_distill`, plus free `sample: true` previews).
 
 ## Frameworks
 
