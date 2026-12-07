@@ -335,7 +335,7 @@ Tools for monitoring application performance and infrastructure health.
 - [kame6493-del/mcp-diagnostics](https://github.com/kame6493-del/mcp-diagnostics) 📇 ☁️ - Website and server diagnostics MCP server for DNS, SSL, HTTP headers, security audits, WHOIS, and tech-stack detection.
 - [vdalhambra/siteaudit-mcp](https://github.com/vdalhambra/siteaudit-mcp) 🐍 ☁️ - URL audit MCP server for SEO, performance, accessibility, and security checks.
 - [Voidly](https://github.com/voidly-ai/mcp-server) 📇 ☁️ - MCP server for global network and censorship intelligence, useful for service-accessibility monitoring and blocking diagnostics.
-- [stqnbapxao-source/structmint-b2b-automation-kit](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit) 📇 ☁️ - Remote Streamable HTTP & npx MCP server featuring bulk Google Lighthouse & Core Web Vitals regression audits, sitemap/security-header drift checks, PDF OCR/table diffs, and media optimization.
+- [stqnbapxao-source/structmint-b2b-automation-kit](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit) 📇 ☁️ - Remote Streamable HTTP & npx MCP server featuring bulk Google Lighthouse & Core Web Vitals regression audits, PDF OCR/table diffs, Whisper transcription, Sheets sync, and media optimization.
 
 ## Project & Service Management
 
