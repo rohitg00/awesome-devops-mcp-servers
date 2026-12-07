@@ -299,6 +299,7 @@ Tools for analyzing and managing project dependencies across build systems.
 
 ## Monitoring & Observability
 
+- [redash-mcp-pilot](https://github.com/iflytek/redash-mcp-pilot) 📊 🐍 🏠 ☁️ - Operate Redash from AI agents: 40 tools for queries, ad-hoc SQL with safety guard, visualizations, dashboards, in-place widget editing and recycle-bin recovery.
 ### 📊 Metrics & Monitoring
 Tools for collecting, querying, and analyzing metrics in DevOps environments.
 
