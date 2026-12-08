@@ -291,6 +291,7 @@ Web content access and automation capabilities. Enables searching, scraping, and
 ### 🔧 Dependency Analysis
 Tools for analyzing and managing project dependencies across build systems.
 
+- [allengoldon/package-supply-chain-intel-mcp](https://github.com/allengoldon/package-supply-chain-intel-mcp) 🐍 ☁️ 🏠 - Evaluates npm and PyPI dependency health using official registry metadata, 7d/30d download velocity, SPDX licenses, and OSV.dev CVE advisories with a 0-100 health score.
 - [arvindand/maven-tools-mcp](https://github.com/arvindand/maven-tools-mcp) ☕ ☁️ 🏠 🍎 🪟 🐧 - Universal Maven Central dependency intelligence for JVM build tools (Maven, Gradle, SBT, Mill). Provides version lookups, dependency health checks, age analysis, release patterns, and upgrade guidance with Context7 integration.
 - [lunacompsia-oss/mcp-server-changelog](https://github.com/lunacompsia-oss/mcp-server-changelog) 📇 ☁️ 🏠 🍎 🪟 🐧 - Fetch and parse changelogs, release notes, and breaking changes from npm, PyPI, crates.io, and GitHub repositories.
 - [lunacompsia-oss/mcp-server-deps](https://github.com/lunacompsia-oss/mcp-server-deps) 📇 ☁️ 🏠 🍎 🪟 🐧 - Analyze dependency trees, check for vulnerabilities via OSV.dev, and audit outdated packages across npm, PyPI, and crates.io.
