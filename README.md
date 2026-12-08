@@ -291,6 +291,7 @@ Web content access and automation capabilities. Enables searching, scraping, and
 ### 🔧 Dependency Analysis
 Tools for analyzing and managing project dependencies across build systems.
 
+- [arcade-agent/arcade-agent](https://github.com/arcade-agent/arcade-agent) 🐍 🏠 🍎 🪟 🐧 - Local-first software architecture recovery (PKG, WCA, ACDC), ECSA 2017 smell detection, dependency graph analysis, and deterministic conformance guardrails (`arcade-guard`) across Java, Python, C/C++, TypeScript, Go, Kotlin, and Rust.
 - [arvindand/maven-tools-mcp](https://github.com/arvindand/maven-tools-mcp) ☕ ☁️ 🏠 🍎 🪟 🐧 - Universal Maven Central dependency intelligence for JVM build tools (Maven, Gradle, SBT, Mill). Provides version lookups, dependency health checks, age analysis, release patterns, and upgrade guidance with Context7 integration.
 - [lunacompsia-oss/mcp-server-changelog](https://github.com/lunacompsia-oss/mcp-server-changelog) 📇 ☁️ 🏠 🍎 🪟 🐧 - Fetch and parse changelogs, release notes, and breaking changes from npm, PyPI, crates.io, and GitHub repositories.
 - [lunacompsia-oss/mcp-server-deps](https://github.com/lunacompsia-oss/mcp-server-deps) 📇 ☁️ 🏠 🍎 🪟 🐧 - Analyze dependency trees, check for vulnerabilities via OSV.dev, and audit outdated packages across npm, PyPI, and crates.io.
