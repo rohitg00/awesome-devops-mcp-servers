@@ -302,6 +302,7 @@ Tools for analyzing and managing project dependencies across build systems.
 ### 📊 Metrics & Monitoring
 Tools for collecting, querying, and analyzing metrics in DevOps environments.
 
+- [allengoldon/api-changelog-breaking-monitor](https://github.com/allengoldon/api-changelog-breaking-monitor) 🐍 ☁️ 🏠 - Semantic OpenAPI/Swagger diffing and breaking-change monitoring across GitHub Releases, RSS/Atom feeds, and HTML changelogs with SSRF-protected fetching and hosted Apify MCP support.
 - [CaesarYangs/prometheus_mcp_server](https://github.com/CaesarYangs/prometheus_mcp_server) 🐍 ☁️ - A Model Context Protocol server enabling LLMs to query, analyze, and interact with Prometheus databases through predefined routes.
 - [etruong42/prometheus-mcp](https://github.com/etruong42/prometheus-mcp) 🐍 ☁️ - MCP server to connect LLMs with Prometheus HTTP API for metrics querying and analysis.
 - [loginmqv/mcp-server-prometheus](https://github.com/loginmqv/mcp-server-prometheus) 📇 ☁️ - MCP server for interacting with Prometheus, enabling AI assistants to query and analyze metrics data.
