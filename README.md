@@ -173,6 +173,8 @@ MCP servers for security operations, vulnerability scanning, and threat detectio
 - [ExposureGuard/exposureguard-mcp](https://github.com/ExposureGuard/exposureguard-mcp) 🐍 ☁️ 🍎 🪟 🐧 - Domain security scanning MCP server for SPF, DMARC, SSL, headers, DNSSEC, and open-port checks with remediation guidance.
 - [IgorGanapolsky/ThumbGate](https://github.com/IgorGanapolsky/ThumbGate) 📇 🏠 - Pre-action gates for AI coding agents, blocking risky or repeated mistakes before they affect code or systems.
 - [matthiastjong/shellgate](https://github.com/matthiastjong/shellgate) 📇 ☁️/🏠 - Self-hosted secure gateway for AI agents with scoped tokens, credential injection, human review, SSH execution, and audit trails.
+- [foredstudio/oleg-x402-tools](https://github.com/foredstudio/oleg-x402-tools) 📇 ☁️ - Remote MCP server (`https://x402.fored.id/mcp`) exposing 81 total tools (41 paid x402 Base USDC endpoints and 40 free limited-input preview tools) covering security and verification (DNS/TLS, HTTP headers, X.509, email anti-spoofing, npm/PyPI/GitHub supply-chain audits) alongside developer utilities (OpenAPI linting, RDAP); full MCP and REST audits require Base USDC payment via x402.
+
 
 ## CI/CD & DevOps Pipelines
 
