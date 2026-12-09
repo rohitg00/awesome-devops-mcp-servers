@@ -173,6 +173,7 @@ MCP servers for security operations, vulnerability scanning, and threat detectio
 - [ExposureGuard/exposureguard-mcp](https://github.com/ExposureGuard/exposureguard-mcp) 🐍 ☁️ 🍎 🪟 🐧 - Domain security scanning MCP server for SPF, DMARC, SSL, headers, DNSSEC, and open-port checks with remediation guidance.
 - [IgorGanapolsky/ThumbGate](https://github.com/IgorGanapolsky/ThumbGate) 📇 🏠 - Pre-action gates for AI coding agents, blocking risky or repeated mistakes before they affect code or systems.
 - [matthiastjong/shellgate](https://github.com/matthiastjong/shellgate) 📇 ☁️/🏠 - Self-hosted secure gateway for AI agents with scoped tokens, credential injection, human review, SSH execution, and audit trails.
+- [Scavenger Security Labs](https://api.leanupjs.org) ☁️ - Remote MCP server (`https://api.leanupjs.org/mcp`) providing 5 pay-per-call Base USDC x402 security audit tools (`solana_rug_check`, `evm_token_check`, `evm_hook_check`, `wallet_risk_check`, `url_safety_check`) for on-chain token/wallet risk, EVM bytecode hooks, and SSRF/TLS URL safety.
 
 ## CI/CD & DevOps Pipelines
 
