@@ -136,6 +136,8 @@ Interact with Git repositories and version control platforms. Enables repository
 ### 🔒 Security
 MCP servers for security operations, vulnerability scanning, and threat detection.
 
+- [OLEG x402 Security & DevOps MCP](https://x402.fored.id) 📇 ☁️ - Remote Streamable HTTP MCP server (`https://x402.fored.id/mcp`) with 250+ live DevSecOps tools: DNS/TLS, HTTP headers, CSP/CORS, Dockerfile, K8s/Terraform/GitHub Actions, OpenAPI, and OSV CVE audits via Base USDC x402.
+
 - [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) ☕ 🏠 - A Model Context Protocol server for Ghidra that enables LLMs to autonomously reverse engineer applications. Provides tools for decompiling binaries, renaming methods and data, and listing methods, classes, imports, and exports.
 - [13bm/GhidraMCP](https://github.com/13bm/GhidraMCP) 🐍 ☕ 🏠 - MCP server for integrating Ghidra with AI assistants. This plugin enables binary analysis, providing tools for function inspection, decompilation, memory exploration, and import/export analysis via the Model Context Protocol.
 - [BurtTheCoder/mcp-shodan](https://github.com/BurtTheCoder/mcp-shodan) 📇 🪟 ☁️ - MCP server for querying the Shodan API and Shodan CVEDB. This server provides tools for IP lookups, device searches, DNS lookups, vulnerability queries, CPE lookups, and more.
