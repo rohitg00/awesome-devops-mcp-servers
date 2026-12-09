@@ -173,6 +173,7 @@ MCP servers for security operations, vulnerability scanning, and threat detectio
 - [ExposureGuard/exposureguard-mcp](https://github.com/ExposureGuard/exposureguard-mcp) 🐍 ☁️ 🍎 🪟 🐧 - Domain security scanning MCP server for SPF, DMARC, SSL, headers, DNSSEC, and open-port checks with remediation guidance.
 - [IgorGanapolsky/ThumbGate](https://github.com/IgorGanapolsky/ThumbGate) 📇 🏠 - Pre-action gates for AI coding agents, blocking risky or repeated mistakes before they affect code or systems.
 - [matthiastjong/shellgate](https://github.com/matthiastjong/shellgate) 📇 ☁️/🏠 - Self-hosted secure gateway for AI agents with scoped tokens, credential injection, human review, SSH execution, and audit trails.
+- [VoxellInc/vciy-mcp](https://github.com/VoxellInc/vciy-mcp) 🎖️ 📇 ☁️ 🏠 - Official MCP server (`ai.voxell/vciy`) for [vciy](https://vciy.com/mcp) providing deterministic multi-authority CVE lookups, Trivy/Grype/SARIF scanner crushing, upstream fix-commit patch audits, exact version checks, and CycloneDX/OpenVEX KEV gating over Streamable HTTP and stdio.
 
 ## CI/CD & DevOps Pipelines
 
