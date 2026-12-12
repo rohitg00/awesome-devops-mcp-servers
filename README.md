@@ -173,7 +173,7 @@ MCP servers for security operations, vulnerability scanning, and threat detectio
 - [ExposureGuard/exposureguard-mcp](https://github.com/ExposureGuard/exposureguard-mcp) 🐍 ☁️ 🍎 🪟 🐧 - Domain security scanning MCP server for SPF, DMARC, SSL, headers, DNSSEC, and open-port checks with remediation guidance.
 - [IgorGanapolsky/ThumbGate](https://github.com/IgorGanapolsky/ThumbGate) 📇 🏠 - Pre-action gates for AI coding agents, blocking risky or repeated mistakes before they affect code or systems.
 - [matthiastjong/shellgate](https://github.com/matthiastjong/shellgate) 📇 ☁️/🏠 - Self-hosted secure gateway for AI agents with scoped tokens, credential injection, human review, SSH execution, and audit trails.
-- [hugo12358/kovatools-mcp-server](https://github.com/hugo12358/kovatools-mcp-server) 📇 ☁️ - Stateless keyless Streamable HTTP MCP server (`https://kovatoolsstudio.com/api/mcp`) with 11 free deterministic compliance & auditing tools covering EU NIS2/DORA, GDPR DPA/HIPAA, EU AI Act (2026/1744), WCAG 2.2 accessibility, EN 16931 XML validation, and zero-retention statutory checks.
+- [hugo12358/kovatools-mcp-server](https://github.com/hugo12358/kovatools-mcp-server) 📇 ☁️ - Stateless keyless Streamable HTTP MCP server (`https://kovatoolsstudio.com/api/mcp`) with 11 free tools including compliance and auditing checks for EU NIS2/DORA, GDPR DPA/HIPAA, EU AI Act (Regulation (EU) 2024/1689 as amended by 2026/1744), WCAG 2.2 accessibility, EN 16931 XML validation, and zero-retention finance/statutory utilities.
 
 ## CI/CD & DevOps Pipelines
 
