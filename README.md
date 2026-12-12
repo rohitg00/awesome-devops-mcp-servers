@@ -335,6 +335,7 @@ Tools for monitoring application performance and infrastructure health.
 - [kame6493-del/mcp-diagnostics](https://github.com/kame6493-del/mcp-diagnostics) 📇 ☁️ - Website and server diagnostics MCP server for DNS, SSL, HTTP headers, security audits, WHOIS, and tech-stack detection.
 - [vdalhambra/siteaudit-mcp](https://github.com/vdalhambra/siteaudit-mcp) 🐍 ☁️ - URL audit MCP server for SEO, performance, accessibility, and security checks.
 - [Voidly](https://github.com/voidly-ai/mcp-server) 📇 ☁️ - MCP server for global network and censorship intelligence, useful for service-accessibility monitoring and blocking diagnostics.
+- [FlicLabs/domainsense-mcp](https://github.com/FlicLabs/domainsense-mcp) 🎖️ ☁️ - Zero-auth Streamable HTTP MCP server (`https://domainsense.org/mcp`) with 8 tools for live IANA RDAP and Cloudflare DoH (NS/A/AAAA/MX/TXT/CAA) DNS lookups, 4-domain side-by-side comparison, 1,435+ IANA TLD Atlas, Verisign DNIB market pulse, and programmatic Stripe Checkout for concierge domain acquisition ($149) or Pro monitoring ($19/mo).
 
 ## Project & Service Management
 
