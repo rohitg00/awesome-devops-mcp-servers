@@ -370,6 +370,7 @@ Tools for persistent memory, context management, and knowledge retention for AI 
 ### 💰 API Cost Management
 Tools for tracking and comparing model/API pricing for AI-agent workloads.
 - [benbencodes/llm-prices](https://github.com/benbencodes/llm-prices) 🐍 🏠 - Zero-dependency Python CLI, library, and MCP server for calculating and comparing LLM API costs across major providers.
+- [AshishAgrawal101/llmtap](https://github.com/AshishAgrawal101/llmtap) 🐍 🏠 - Query local LLM spending and inspect recorded requests to find prompt cache misses that increased input costs.
 
 ## Frameworks
 
