@@ -352,6 +352,7 @@ Tools for managing projects, issues, and workflows.
 - [Pangu-Immortal/qflow](https://github.com/Pangu-Immortal/qflow) 🐍 🏠 - AI project-management MCP server for task tracking, spec-driven development, multi-agent collaboration, quality gates, and workflow automation.
 ### 🌐 CMS & Web Platforms
 Tools for managing web publishing platforms and CMS-backed services.
+- [Alexanderhe1212/open-backlink-kit](https://github.com/Alexanderhe1212/open-backlink-kit) 📇 🏠 - Zero-dependency Node.js SEO/GEO (AI Search) 13-point page and whole-site auditor, AI crawlability checker, and local stdio MCP server.
 - [mvtandas/wp-cli-mcp](https://github.com/mvtandas/wp-cli-mcp) 📇 🏠 - WordPress management MCP server built on WP-CLI for themes, plugins, posts, menus, users, database operations, and scaffolding.
 
 ## AI Agent Infrastructure
