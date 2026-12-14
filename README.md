@@ -232,6 +232,7 @@ Full coding agents that enable LLMs to read, edit, and execute code and solve ge
 - [cafeTechne/antigravity-link-extension](https://github.com/cafeTechne/antigravity-link-extension) 📇 🏠 🍎 🪟 🐧 - Mobile companion and MCP/OpenAPI bridge for Google's Antigravity IDE, enabling remote session viewing and control.
 - [williamzujkowski/nexus-agents](https://github.com/williamzujkowski/nexus-agents) 🐍 🏠 - Multi-CLI AI coding-agent orchestration with consensus review, governance rules, telemetry, and development-pipeline workflows.
 - [sipyourdrink-ltd/bernstein](https://github.com/sipyourdrink-ltd/bernstein) 🐍 🏠 - Multi-agent CLI coding orchestrator with worktree isolation, model routing, quality gates, and audit logging.
+- [loofare/initarch-mcp](https://github.com/loofare/initarch-mcp) 🎖️ 📇 ☁️ - Pre-build software architecture advisor and maintainability Cookbook (`ARCHITECTURE.md`) MCP for Claude Code, Cursor, WorkBuddy, and Codex with daily verified releases, official cloud starter pricing, and zero source-code upload (Official MCP Registry `com.initarch/mcp`, hosted Streamable HTTP at `https://initarch.com/mcp`).
 
 ### 🔗 Aggregators
 Servers for accessing many apps and tools through a single MCP server.
