@@ -5,6 +5,7 @@ A curated list of awesome Model Context Protocol (MCP) servers focused on DevOps
 ## What is MCP?
 
 [MCP](https://modelcontextprotocol.io/) is an open protocol that enables AI models to securely interact with local and remote resources through standardized server implementations. This list focuses on DevOps-related MCP servers that extend AI capabilities through cloud infrastructure management, CLI operations, version control, security scanning, and other DevOps-related services.
+- [Teleion Org Brain](https://github.com/aidonerightcorp/teleion-org-brain-grok-plugin) - Remote Streamable HTTP OAuth 2.1 MCP server on Cloudflare Workers (`https://app.teleionlabs.com/mcp/v1`, Official MCP Registry `com.teleionlabs.app/teleion-org-brain`) with deterministic draft `HOLD` gates and `-96.6%` prompt token compression.
 
 ## Related Resources
 
