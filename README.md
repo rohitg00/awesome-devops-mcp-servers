@@ -188,6 +188,7 @@ Tools for automating the integration of code changes and running tests.
 Tools specifically designed for mobile application CI/CD pipelines.
 
 - [stefanoamorelli/codemagic-mcp](https://github.com/stefanoamorelli/codemagic-mcp) 🐍 ☁️ - Codemagic CI/CD MCP Server for mobile app CI/CD pipeline management.
+- [Cap-go/mcp](https://github.com/Cap-go/mcp) 🎖️ ☁️ - Official Capgo MCP server for Capacitor apps (hosted Streamable HTTP, OAuth or API key): request native iOS and Android builds and read logs, move channels to new live update bundles, pause rollouts, check update health.
 
 ### 🔄 DevOps Visibility
 Tools for providing visibility across the entire DevOps lifecycle.
