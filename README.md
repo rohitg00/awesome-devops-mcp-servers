@@ -173,7 +173,7 @@ MCP servers for security operations, vulnerability scanning, and threat detectio
 - [ExposureGuard/exposureguard-mcp](https://github.com/ExposureGuard/exposureguard-mcp) 🐍 ☁️ 🍎 🪟 🐧 - Domain security scanning MCP server for SPF, DMARC, SSL, headers, DNSSEC, and open-port checks with remediation guidance.
 - [IgorGanapolsky/ThumbGate](https://github.com/IgorGanapolsky/ThumbGate) 📇 🏠 - Pre-action gates for AI coding agents, blocking risky or repeated mistakes before they affect code or systems.
 - [matthiastjong/shellgate](https://github.com/matthiastjong/shellgate) 📇 ☁️/🏠 - Self-hosted secure gateway for AI agents with scoped tokens, credential injection, human review, SSH execution, and audit trails.
-- [bergvictor/vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit) 🐍 ☁️ - Streamable-HTTP MCP toolkit and MIT n8n workflows for SecOps and compliance automation: US CISA KEV zero-days and NIST NVD CVE 2.0 cross-enrichment, SEC Form 8-K Item 1.05 cyber breach disclosures, B2B DNS MX/SPF/DMARC verification, and US Treasury OFAC sanctions and crypto wallet screening.
+- [bergvictor/vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit) ☁️ - Hosted Streamable-HTTP MCP server configuration for CISA KEV and NVD CVE lookups, SEC Form 8-K cyber disclosures, DNS MX/SPF/DMARC checks, and OFAC sanctions screening.
 
 ## CI/CD & DevOps Pipelines
 
