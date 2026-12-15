@@ -9,6 +9,7 @@ A curated list of awesome Model Context Protocol (MCP) servers focused on DevOps
 ## Related Resources
 
 - [awesome](https://github.com/sindresorhus/awesome#readme) - Awesome lists about all kinds of interesting topics.
+- [apify-b2b-rag-mcp-server](https://github.com/yy3350008-lgtm/apify-b2b-rag-mcp-server) - Zero-dependency MCP server for OpenAPI/docs RAG chunking, GitHub repository & SPDX license compliance intelligence, AI Search (GEO) & technical SEO auditing, and developer intent monitoring.
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers/) - A comprehensive list of all MCP servers.
 - [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients/) - A list of MCP clients.
 
