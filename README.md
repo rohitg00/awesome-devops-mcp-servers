@@ -88,6 +88,8 @@ Tools for managing containers, Kubernetes clusters, and related orchestration pl
 
 #### GCP
 - [eniayomi/gcp-mcp](https://github.com/eniayomi/gcp-mcp) 📇 ☁️ - A Model Context Protocol server for Google Cloud Platform, enabling AI assistants to interact with GCP resources.
+- [Zhenqiang-Weng/colab-local-mcp](https://github.com/Zhenqiang-Weng/colab-local-mcp) 🐍 🏠 🍎 🐧 - Local MCP server (28 tools) connecting AI coding agents to Google Colab GPU/TPU runtimes (`T4`/`L4`/`A100`/`H100`), browser Colab UI, native Google Drive mounting via `dfs_ephemeral` hook, VM GCP auth, and detached background jobs.
+- [Zhenqiang-Weng/compute-sched](https://github.com/Zhenqiang-Weng/compute-sched) 🐍 🏠 🍎 🐧 - Zero-dependency machine-wide GPU/CPU scheduler daemon and stdio MCP server unifying Google Colab (auto GPU tier fallback and idle auto-stop) and private Kaggle `2xT4` batch jobs for multi-agent workloads.
 
 #### Other Cloud Platforms
 - [bright8192/esxi-mcp-server](https://github.com/bright8192/esxi-mcp-server) 🐍 ☁️ - A VMware ESXi/vCenter management server based on MCP (Model Control Protocol), providing simple REST API interfaces for virtual machine management.
@@ -232,6 +234,9 @@ Full coding agents that enable LLMs to read, edit, and execute code and solve ge
 - [cafeTechne/antigravity-link-extension](https://github.com/cafeTechne/antigravity-link-extension) 📇 🏠 🍎 🪟 🐧 - Mobile companion and MCP/OpenAPI bridge for Google's Antigravity IDE, enabling remote session viewing and control.
 - [williamzujkowski/nexus-agents](https://github.com/williamzujkowski/nexus-agents) 🐍 🏠 - Multi-CLI AI coding-agent orchestration with consensus review, governance rules, telemetry, and development-pipeline workflows.
 - [sipyourdrink-ltd/bernstein](https://github.com/sipyourdrink-ltd/bernstein) 🐍 🏠 - Multi-agent CLI coding orchestrator with worktree isolation, model routing, quality gates, and audit logging.
+
+- [Zhenqiang-Weng/antigravity-bridge](https://github.com/Zhenqiang-Weng/antigravity-bridge) 🐍 🏠 🍎 🐧 - Zero-dependency local Unix-socket sidecar and stdio MCP server bridging live Antigravity IDE sessions with external coding agents (Codex CLI, Claude Code, Cursor, OpenCode).
+- [Zhenqiang-Weng/astra-subagent](https://github.com/Zhenqiang-Weng/astra-subagent) 🐍 🏠 🍎 🐧 - Reusable subagent CLI, stdio MCP server, and Antigravity plugin for delegating architecture design, mathematical derivations, and critical code reviews via local `codex` CLI.
 
 ### 🔗 Aggregators
 Servers for accessing many apps and tools through a single MCP server.
