@@ -203,6 +203,7 @@ Code execution servers. Allow LLMs to execute code in a secure environment.
 - [yepcode/mcp-server-js](https://github.com/yepcode/mcp-server-js) 🎖️ 📇 ☁️ - Execute any LLM-generated code in a secure and scalable sandbox environment and create your own MCP tools using JavaScript or Python, with full support for NPM and PyPI packages
 - [ckanthony/openapi-mcp](https://github.com/ckanthony/openapi-mcp) 🏎️ ☁️ - OpenAPI-MCP: Dockerized MCP Server to allow your AI agent to access any API with existing api docs.
 - [alfonsograziano/node-code-sandbox-mcp](https://github.com/alfonsograziano/node-code-sandbox-mcp) 📇 🏠 – A Node.js MCP server that spins up isolated Docker-based sandboxes for executing JavaScript snippets with on-the-fly npm dependency installation and clean teardown
+- [wbw20000/gold-vm-manager](https://github.com/wbw20000/gold-vm-manager) 🍎 🏠 - Native macOS GUI that provisions Tart VMs on Apple Silicon as isolated Linux sandboxes where AI coding agents can run, break, and rebuild in seconds, with one-click templates and drag-and-drop file transfer.
 
 ### 🧪 Testing & Chaos Engineering
 Tools for testing, fault injection, and resilience validation.
