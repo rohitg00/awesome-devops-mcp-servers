@@ -9,7 +9,6 @@ A curated list of awesome Model Context Protocol (MCP) servers focused on DevOps
 ## Related Resources
 
 - [awesome](https://github.com/sindresorhus/awesome#readme) - Awesome lists about all kinds of interesting topics.
-- [apify-b2b-rag-mcp-server](https://github.com/yy3350008-lgtm/apify-b2b-rag-mcp-server) - Zero-dependency MCP server for OpenAPI/docs RAG chunking, GitHub repository & SPDX license compliance intelligence, AI Search (GEO) & technical SEO auditing, and developer intent monitoring.
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers/) - A comprehensive list of all MCP servers.
 - [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients/) - A list of MCP clients.
 
@@ -133,6 +132,7 @@ Interact with Git repositories and version control platforms. Enables repository
 - [Tiberriver256/mcp-server-azure-devops](https://github.com/Tiberriver256/mcp-server-azure-devops) 📇 ☁️ - Azure DevOps integration for repository management, work items, and pipelines.
 - [zach-snell/bbkt](https://github.com/zach-snell/bbkt) 🏎️ ☁️ 🍎 🪟 🐧 - Bitbucket Cloud CLI and MCP server. Manages workspaces, repos, PRs, pipelines, issues, and source code. Token introspection hides tools the API key can't use.
 - [rog0x/mcp-git-tools](https://github.com/rog0x/mcp-git-tools) 📇 🏠 - Git log analysis, blame, diff viewer, branch management, and repository statistics.
+- [yy3350008-lgtm/apify-b2b-rag-mcp-server](https://github.com/yy3350008-lgtm/apify-b2b-rag-mcp-server) 🐍 ☁️ 🏠 - MCP server for GitHub repository and SPDX license compliance intelligence, OpenAPI/docs RAG chunking, technical SEO/GEO auditing, and developer buying-intent monitoring.
 
 ### 🔒 Security
 MCP servers for security operations, vulnerability scanning, and threat detection.
