@@ -188,6 +188,7 @@ Tools for automating the integration of code changes and running tests.
 Tools specifically designed for mobile application CI/CD pipelines.
 
 - [stefanoamorelli/codemagic-mcp](https://github.com/stefanoamorelli/codemagic-mcp) 🐍 ☁️ - Codemagic CI/CD MCP Server for mobile app CI/CD pipeline management.
+- [LambdaTest/embody](https://github.com/LambdaTest/embody) 🎖️ 📇 ☁️ - TestMu Embody: lease a real iPhone or Android phone, Android emulator, iOS Simulator, macOS VM with Xcode or Linux desktop to build, install and check an app.
 
 ### 🔄 DevOps Visibility
 Tools for providing visibility across the entire DevOps lifecycle.
