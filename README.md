@@ -264,7 +264,7 @@ Servers for accessing many apps and tools through a single MCP server.
 - [lazymac/mcp](https://github.com/lazymac2x/lazymac-mcp) - Unified MCP server exposing developer utilities such as QR generation, IP geolocation, AI cost helpers, LLM routing, and privacy tooling.
 - [lazymac/k-mcp](https://github.com/lazymac2x/lazymac-k-mcp) - Korea-focused MCP utilities for privacy compliance, KRW/BOK rates, business registration lookup, geocoding, and NLP.
 - [unitedideas/nothumansearch](https://github.com/unitedideas/nothumansearch) 🏎️ ☁️ - MCP server for discovering agent-first tools and checking agentic readiness signals across indexed sites.
-- [API Keg (26 Remote MCP Servers)](https://github.com/doco-studios/apikeg-mcp) 📇 ☁️ - Catalog of 26 stateless remote Streamable HTTP MCP servers (`*.apikeg.com/mcp`) and REST APIs covering log/HAR distillation, OpenAPI subgraph slicing, webhook QA, DNS/SPF/DMARC security, CSV SQL, Office/PDF generation, tech-stack & SEO inspection, and data extraction ([apikeg.com](https://apikeg.com)).
+- [API Keg Unified Hub & 26 Remote MCP Servers](https://github.com/doco-studios/apikeg-mcp) 📇 ☁️ - Unified remote Streamable HTTP MCP hub (`https://apikeg.com/mcp`, with `?bundle=coding|revops|docs|web|commerce` bundles) and 26 specialized servers (`*.apikeg.com/mcp`, 69 tools) covering log/HAR distillation, OpenAPI subgraph slicing, webhook QA, DNS/SPF/DMARC security, CSV SQL, Office/PDF generation, tech-stack & SEO inspection, and data extraction ([apikeg.com](https://apikeg.com)).
 
 ### 📂 Browser Automation
 Web content access and automation capabilities. Enables searching, scraping, and processing web content in AI-friendly formats.
