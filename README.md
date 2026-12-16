@@ -101,6 +101,7 @@ Tools for managing containers, Kubernetes clusters, and related orchestration pl
 Interact with databases, execute queries, inspect schemas, and manage data.
 
 - [haymon-ai/database](https://github.com/haymon-ai/database) 🦀 🏠 - Single-binary MCP server for MySQL, MariaDB, PostgreSQL & SQLite with zero runtime dependencies.
+- [API Keg Sheet SQL](https://sheet-sql.apikeg.com) 📇 ☁️ - Remote Streamable HTTP MCP server (`sheet-sql.apikeg.com/mcp`) executing SQL `JOIN`s, CTEs, and window functions over CSV/JSON datasets and compiling formula-backed `.xlsx` workbooks.
 
 ### 🖥️ Command Line
 Run commands, capture output and otherwise interact with shells and command line tools.
@@ -171,6 +172,7 @@ MCP servers for security operations, vulnerability scanning, and threat detectio
 - [Scottpedia0/access](https://github.com/Scottpedia0/access) 📇 🏠 🍎 🪟 🐧 - Self-hosted credential store, API proxy, and MCP server that lets agents access services through one controlled bearer token.
 - [ExposureGuard/haldir](https://github.com/ExposureGuard/haldir) 🐍 ☁️ 🍎 🪟 🐧 - Agent security layer for scoped sessions, secrets, audit trails, and proxy-based tool-call review.
 - [ExposureGuard/exposureguard-mcp](https://github.com/ExposureGuard/exposureguard-mcp) 🐍 ☁️ 🍎 🪟 🐧 - Domain security scanning MCP server for SPF, DMARC, SSL, headers, DNSSEC, and open-port checks with remediation guidance.
+- [API Keg Domain Deliverability & WHOIS/RDAP](https://domain-deliverability.apikeg.com) 📇 ☁️ - Remote Streamable HTTP MCP servers (`domain-deliverability.apikeg.com/mcp`, `whois-rdap.apikeg.com/mcp`) for recursive 10-lookup SPF, DMARC, DKIM, BIMI, RDAP registration lifecycle, and DNSSEC validation.
 - [IgorGanapolsky/ThumbGate](https://github.com/IgorGanapolsky/ThumbGate) 📇 🏠 - Pre-action gates for AI coding agents, blocking risky or repeated mistakes before they affect code or systems.
 - [matthiastjong/shellgate](https://github.com/matthiastjong/shellgate) 📇 ☁️/🏠 - Self-hosted secure gateway for AI agents with scoped tokens, credential injection, human review, SSH execution, and audit trails.
 
@@ -213,6 +215,7 @@ Tools for testing, fault injection, and resilience validation.
 - [rog0x/mcp-testing-tools](https://github.com/rog0x/mcp-testing-tools) 📇 🏠 - Unit test generation, coverage analysis, test planning, fixture generation, and mutation testing suggestions.
 - [rog0x/mcp-perf-tools](https://github.com/rog0x/mcp-perf-tools) 📇 🏠 - Benchmarking, profiling, memory analysis, CPU analysis, and load testing.
 - [rog0x/mcp-log-tools](https://github.com/rog0x/mcp-log-tools) 📇 🏠 - Log parsing, pattern detection, error extraction, log statistics, and anomaly detection.
+- [API Keg HookSink, Trace Diet & MailPreflight](https://hook-sink.apikeg.com) 📇 ☁️ - Zero-install remote Streamable HTTP MCP servers for free temporary webhook capture & Stripe/GitHub/Shopify/Slack HMAC verification (`hook-sink.apikeg.com/mcp`), secret-redacted `.har` & 50K-line CI/Kubernetes log clustering (`trace-diet.apikeg.com/mcp`), and pre-send HTML email QA (`mail-preflight.apikeg.com/mcp`).
 
 ### 🤖 Coding Agents
 Full coding agents that enable LLMs to read, edit, and execute code and solve general programming tasks completely autonomously.
@@ -261,6 +264,7 @@ Servers for accessing many apps and tools through a single MCP server.
 - [lazymac/mcp](https://github.com/lazymac2x/lazymac-mcp) - Unified MCP server exposing developer utilities such as QR generation, IP geolocation, AI cost helpers, LLM routing, and privacy tooling.
 - [lazymac/k-mcp](https://github.com/lazymac2x/lazymac-k-mcp) - Korea-focused MCP utilities for privacy compliance, KRW/BOK rates, business registration lookup, geocoding, and NLP.
 - [unitedideas/nothumansearch](https://github.com/unitedideas/nothumansearch) 🏎️ ☁️ - MCP server for discovering agent-first tools and checking agentic readiness signals across indexed sites.
+- [API Keg Unified Hub & 26 Remote MCP Servers](https://github.com/doco-studios/apikeg-mcp) 📇 ☁️ - Unified remote Streamable HTTP MCP hub (`https://apikeg.com/mcp`, with `?bundle=coding|revops|docs|web|commerce` bundles) and 26 specialized servers (`*.apikeg.com/mcp`, 69 tools) covering log/HAR distillation, OpenAPI subgraph slicing, webhook QA, DNS/SPF/DMARC security, CSV SQL, Office/PDF generation, tech-stack & SEO inspection, and data extraction ([apikeg.com](https://apikeg.com)).
 
 ### 📂 Browser Automation
 Web content access and automation capabilities. Enables searching, scraping, and processing web content in AI-friendly formats.
@@ -285,6 +289,7 @@ Web content access and automation capabilities. Enables searching, scraping, and
 - [plasmate-labs/plasmate-mcp](https://github.com/plasmate-labs/plasmate-mcp) 📇 ☁️ - MCP server for Plasmate web-content capture and processing workflows in AI coding assistants.
 - [achiya-automation/safari-mcp](https://github.com/achiya-automation/safari-mcp) 📇 🏠 🍎 - Native Safari browser automation for AI agents on macOS, including navigation, interaction, screenshots, network inspection, and accessibility snapshots.
 - [opentabs-dev/opentabs](https://github.com/opentabs-dev/opentabs) 📇 🏠 - Plugin-based MCP server for giving AI agents structured access to web applications through the user's browser session.
+- [API Keg DOM Harvest, Site Intel & SEO Graph](https://dom-harvest.apikeg.com) 📇 ☁️ - Remote Streamable HTTP MCP servers for Markdown/table/card web extraction (`dom-harvest.apikeg.com/mcp`), tech-stack & 25-page technical SEO auditing (`site-intel.apikeg.com/mcp`), and backlink/keyword intelligence (`seo-graph.apikeg.com/mcp`).
 
 ## Build Tools & Dependency Management
 
@@ -367,6 +372,7 @@ Tools for persistent memory, context management, and knowledge retention for AI 
 - [novyxlabs/novyx-mcp](https://github.com/novyxlabs/novyx-mcp) 🐍 🏠 ☁️ - Persistent memory and governance for AI agents with local core memory and optional cloud-backed policy, approval, and audit workflows.
 - [eidetic-works/nucleus-mcp](https://github.com/eidetic-works/nucleus-mcp) 🐍 🏠 - Persistent memory and execution context MCP server for AI IDEs, with local-first project memory and governance tools.
 - [qualixar/superlocalmemory](https://github.com/qualixar/superlocalmemory) 🐍 📇 🏠 - Local-first persistent agent memory with hybrid retrieval across semantic, lexical, temporal, and graph signals.
+- [API Keg Context Crush & Spec Slice](https://context-crush.apikeg.com) 📇 ☁️ - Remote Streamable HTTP MCP servers that cut agent context burn by 65–99% across `.vtt` transcripts, `.eml` chains, Slack/Jira exports (`context-crush.apikeg.com/mcp`), and massive OpenAPI/GraphQL schemas (`spec-slice.apikeg.com/mcp`).
 ### 💰 API Cost Management
 Tools for tracking and comparing model/API pricing for AI-agent workloads.
 - [benbencodes/llm-prices](https://github.com/benbencodes/llm-prices) 🐍 🏠 - Zero-dependency Python CLI, library, and MCP server for calculating and comparing LLM API costs across major providers.
