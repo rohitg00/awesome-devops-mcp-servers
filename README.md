@@ -369,6 +369,7 @@ Tools for persistent memory, context management, and knowledge retention for AI 
 - [qualixar/superlocalmemory](https://github.com/qualixar/superlocalmemory) 🐍 📇 🏠 - Local-first persistent agent memory with hybrid retrieval across semantic, lexical, temporal, and graph signals.
 ### 💰 API Cost Management
 Tools for tracking and comparing model/API pricing for AI-agent workloads.
+- [roy-tong/Verovo](https://github.com/roy-tong/Verovo) 🐍 🏠 - Local-first AI agent spend verifier and invoice auditor (CLI + MCP) for Claude Code, Codex, Cursor, OpenCode, and OTel traces.
 - [benbencodes/llm-prices](https://github.com/benbencodes/llm-prices) 🐍 🏠 - Zero-dependency Python CLI, library, and MCP server for calculating and comparing LLM API costs across major providers.
 
 ## Frameworks
