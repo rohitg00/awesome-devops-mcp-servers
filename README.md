@@ -285,6 +285,7 @@ Web content access and automation capabilities. Enables searching, scraping, and
 - [plasmate-labs/plasmate-mcp](https://github.com/plasmate-labs/plasmate-mcp) 📇 ☁️ - MCP server for Plasmate web-content capture and processing workflows in AI coding assistants.
 - [achiya-automation/safari-mcp](https://github.com/achiya-automation/safari-mcp) 📇 🏠 🍎 - Native Safari browser automation for AI agents on macOS, including navigation, interaction, screenshots, network inspection, and accessibility snapshots.
 - [opentabs-dev/opentabs](https://github.com/opentabs-dev/opentabs) 📇 🏠 - Plugin-based MCP server for giving AI agents structured access to web applications through the user's browser session.
+- [joenayer/computer-use-mini](https://github.com/joenayer/computer-use-mini) 🦀 🏠 🍎 🪟 🐧 - Single-binary safe Rust MCP server (`cargo install mini-mcpd`, Official MCP Registry `io.github.joenayer/computer-use-mini`) for signed-in Chrome MV3 automation with incremental ARIA+DOM diffs, native OS accessibility control, shell/PTY, and filesystem tools.
 
 ## Build Tools & Dependency Management
 
