@@ -101,6 +101,7 @@ Tools for managing containers, Kubernetes clusters, and related orchestration pl
 Interact with databases, execute queries, inspect schemas, and manage data.
 
 - [haymon-ai/database](https://github.com/haymon-ai/database) 🦀 🏠 - Single-binary MCP server for MySQL, MariaDB, PostgreSQL & SQLite with zero runtime dependencies.
+- [chuanfeng-he/ddlcanvas](https://github.com/chuanfeng-he/ddlcanvas) 🐍 🏠 - Zero-dependency SQL DDL (PostgreSQL, MySQL, SQLite) and live database ER diagram generator, foreign-key and missing-index migration health doctor, and topological synthetic seed MCP server.
 
 ### 🖥️ Command Line
 Run commands, capture output and otherwise interact with shells and command line tools.
