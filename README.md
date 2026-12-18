@@ -173,7 +173,7 @@ MCP servers for security operations, vulnerability scanning, and threat detectio
 - [ExposureGuard/exposureguard-mcp](https://github.com/ExposureGuard/exposureguard-mcp) 🐍 ☁️ 🍎 🪟 🐧 - Domain security scanning MCP server for SPF, DMARC, SSL, headers, DNSSEC, and open-port checks with remediation guidance.
 - [IgorGanapolsky/ThumbGate](https://github.com/IgorGanapolsky/ThumbGate) 📇 🏠 - Pre-action gates for AI coding agents, blocking risky or repeated mistakes before they affect code or systems.
 - [matthiastjong/shellgate](https://github.com/matthiastjong/shellgate) 📇 ☁️/🏠 - Self-hosted secure gateway for AI agents with scoped tokens, credential injection, human review, SSH execution, and audit trails.
-- [webinstudio-plugins/webin-x402-mcp-gateway](https://github.com/webinstudio-plugins/webin-x402-mcp-gateway) 📇 ☁️ 🏠 - Remote Streamable HTTP and zero-dependency local stdio MCP server for sub-millisecond prompt-injection and invisible Unicode firewalling, GitHub/DNS/SSL security audits, Google OSV CVE checks, URL-to-Markdown extraction, and KRX/SaaS market intelligence (MIT, free previews + optional x402 Base USDC).
+- [webinstudio-plugins/webin-x402-mcp-gateway](https://github.com/webinstudio-plugins/webin-x402-mcp-gateway) 📇 ☁️ - Remote Streamable HTTP MCP gateway (with a zero-dependency local stdio bridge that forwards all RPC requests, including scan text, to the hosted Cloudflare service) for prompt-injection and invisible Unicode firewalling, GitHub/DNS/SSL security audits, Google OSV CVE checks, URL-to-Markdown extraction, and KRX/SaaS market intelligence (MIT, free previews + optional x402 Base USDC).
 
 ## CI/CD & DevOps Pipelines
 
