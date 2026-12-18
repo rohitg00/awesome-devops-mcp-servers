@@ -353,6 +353,7 @@ Tools for managing projects, issues, and workflows.
 ### 🌐 CMS & Web Platforms
 Tools for managing web publishing platforms and CMS-backed services.
 - [mvtandas/wp-cli-mcp](https://github.com/mvtandas/wp-cli-mcp) 📇 🏠 - WordPress management MCP server built on WP-CLI for themes, plugins, posts, menus, users, database operations, and scaffolding.
+- [FlicLabs/agent-skills](https://github.com/FlicLabs/agent-skills) 🎖️ ☁️ - GeminiLaunch remote Streamable HTTP MCP server (`https://www.geminilaunch.com/api/mcp`, 11 tools) to publish HTML, React (JSX), and static ZIP websites directly to live HTTPS URLs with free SSL, SEO metadata, and optional custom domains (Free tier: 3 live sites, 20 publishes/day). [MCP Docs](https://www.geminilaunch.com/mcp).
 
 ## AI Agent Infrastructure
 
