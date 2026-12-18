@@ -183,6 +183,7 @@ Tools for automating the integration of code changes and running tests.
 - [Tiberriver256/mcp-server-github-actions](https://github.com/Tiberriver256/mcp-server-github-actions) 📇 ☁️ - MCP server for interacting with GitHub Actions workflows, enabling AI assistants to manage CI/CD pipelines.
 - [lobehub/mcp-hello-world](https://github.com/lobehub/mcp-hello-world) 📇 ☁️ - A simple Hello World MCP server for CI/CD test.
 - [ratamaha-git/n8n-mcp](https://github.com/ratamaha-git/n8n-mcp) 📇 🏠 - MCP server for authoring n8n workflows: scaffolds custom node TypeScript skeletons, generates valid workflow JSON from natural-language descriptions, and lints workflows for deprecated node types, missing `typeVersion`, and broken connections. Ships with a Claude Code skill.
+- [thanvantuan/llms-txt-seo-auditor](https://github.com/thanvantuan/llms-txt-seo-auditor) 📇 ☁️ 🏠 - Zero-dependency Node.js CLI, CI/CD GitHub Action (`uses: thanvantuan/llms-txt-seo-auditor@v1`), and stateless Streamable HTTP Remote MCP (`vn-seller-nd117-xml-mcp` at `https://radar-day-gia.radardaygia.workers.dev/mcp`) for Technical SEO & AI-search readiness (`llms.txt`, JSON-LD, AI crawler `robots.txt`, `sitemap.xml`) plus ND 117/2025 e-commerce tax/e-invoice checks ([Glama](https://glama.ai/mcp/connectors/io.github.thanvantuan/vn-seller-nd117-xml-mcp), [Live Auditor](https://thanvantuan.github.io/cong-cu-chu-shop-2026/ai-seo-llms-txt-auditor.html)).
 
 ### 📱 Mobile CI/CD
 Tools specifically designed for mobile application CI/CD pipelines.
