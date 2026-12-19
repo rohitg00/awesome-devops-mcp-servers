@@ -173,6 +173,7 @@ MCP servers for security operations, vulnerability scanning, and threat detectio
 - [ExposureGuard/exposureguard-mcp](https://github.com/ExposureGuard/exposureguard-mcp) 🐍 ☁️ 🍎 🪟 🐧 - Domain security scanning MCP server for SPF, DMARC, SSL, headers, DNSSEC, and open-port checks with remediation guidance.
 - [IgorGanapolsky/ThumbGate](https://github.com/IgorGanapolsky/ThumbGate) 📇 🏠 - Pre-action gates for AI coding agents, blocking risky or repeated mistakes before they affect code or systems.
 - [matthiastjong/shellgate](https://github.com/matthiastjong/shellgate) 📇 ☁️/🏠 - Self-hosted secure gateway for AI agents with scoped tokens, credential injection, human review, SSH execution, and audit trails.
+- [Resync](https://resyncsecrets.com/mcp) 🎖️ ☁️ - Official remote MCP server for Resync, a hosted secrets manager for development teams built on OpenBao. List projects, environments and key names, set or delete keys after a preview-and-confirm step, and read values you name. Endpoint `https://app.resyncsecrets.com/api/mcp` (Streamable HTTP, OAuth sign-in).
 
 ## CI/CD & DevOps Pipelines
 
