@@ -173,6 +173,7 @@ MCP servers for security operations, vulnerability scanning, and threat detectio
 - [ExposureGuard/exposureguard-mcp](https://github.com/ExposureGuard/exposureguard-mcp) 🐍 ☁️ 🍎 🪟 🐧 - Domain security scanning MCP server for SPF, DMARC, SSL, headers, DNSSEC, and open-port checks with remediation guidance.
 - [IgorGanapolsky/ThumbGate](https://github.com/IgorGanapolsky/ThumbGate) 📇 🏠 - Pre-action gates for AI coding agents, blocking risky or repeated mistakes before they affect code or systems.
 - [matthiastjong/shellgate](https://github.com/matthiastjong/shellgate) 📇 ☁️/🏠 - Self-hosted secure gateway for AI agents with scoped tokens, credential injection, human review, SSH execution, and audit trails.
+- [stjmelliott/strong-tower-freight-mcp](https://github.com/stjmelliott/strong-tower-freight-mcp) 📇 ☁️/🏠 - MIT Freight Intelligence and AI Governance MCP server ([remote endpoint](https://strongtoweronline.com/mcp), [12-factor AI governance scorecard](https://strongtoweronline.com/calculators/freight-ai-governance-scorecard)) by [Strong Tower Consulting](https://strongtoweronline.com/ai-consulting) for ANSI X12 EDI validation, USDOT FMCSA carrier vetting, EIA diesel FSC, and TMS AI governance readiness.
 
 ## CI/CD & DevOps Pipelines
 
