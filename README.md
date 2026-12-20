@@ -97,6 +97,8 @@ Tools for managing containers, Kubernetes clusters, and related orchestration pl
 - [Qovery/qovery-mcp-server](https://mcp.qovery.com/mcp) 🏎️ ☁️ - Enterprise Kubernetes management via MCP. Deploy and manage applications, databases, Helm charts, and Terraform modules on AWS EKS, GCP GKE, Azure AKS, and Scaleway. Query environments, troubleshoot deployments, monitor infrastructure. [Docs](https://www.qovery.com/docs/copilot/mcp-server). Also has an [AI Agent Skill](https://github.com/Qovery/qovery-skills) for deploying from Claude Code, Cursor, and 30+ tools.
 - [Chain.Love MCP](https://github.com/Chain-Love/chain.love-mcp) 📇 ☁️ - Hosted MCP gateway for discovering and comparing Web3 infrastructure services such as RPCs, indexing, oracles, storage, compute, and developer tools.
 
+- [codecasastudios/cheapcheaphosting-mcp](https://github.com/codecasastudios/cheapcheaphosting-mcp) 🎖️ ☁️ - Official remote Streamable HTTP MCP server (`https://cheapcheaphosting.com/mcp`) for [CheapCheapHosting](https://cheapcheaphosting.com) to deploy Static HTML/React/Vite, PHP 8.3, 1-Click WordPress, Node.js 22, and isolated PostgreSQL & MySQL sites. 500 MB free forever tier (no credit card, automatic HTTPS, custom domains).
+
 ### 🗄️ Database Management
 Interact with databases, execute queries, inspect schemas, and manage data.
 
