@@ -354,6 +354,8 @@ Tools for managing projects, issues, and workflows.
 Tools for managing web publishing platforms and CMS-backed services.
 - [mvtandas/wp-cli-mcp](https://github.com/mvtandas/wp-cli-mcp) 📇 🏠 - WordPress management MCP server built on WP-CLI for themes, plugins, posts, menus, users, database operations, and scaffolding.
 
+- [Learnmore-smart/supaseo-mcp](https://github.com/Learnmore-smart/supaseo-mcp) 📇 🏠 - Free open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`): locally checks `robots.txt` across 16 AI crawlers, `/llms.txt`, XML sitemaps, and SSR meta/JSON-LD/page structure with zero API key, plus optional SupaSEO cloud GEO tools.
+
 ## AI Agent Infrastructure
 
 ### 🧠 Memory & Context
