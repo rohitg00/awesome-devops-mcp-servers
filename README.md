@@ -101,6 +101,7 @@ Tools for managing containers, Kubernetes clusters, and related orchestration pl
 Interact with databases, execute queries, inspect schemas, and manage data.
 
 - [haymon-ai/database](https://github.com/haymon-ai/database) 🦀 🏠 - Single-binary MCP server for MySQL, MariaDB, PostgreSQL & SQLite with zero runtime dependencies.
+- [HalMaor/coreforge10-cursor](https://github.com/HalMaor/coreforge10-cursor) 🏠 🍎 🪟 🐧 - Local multi-core CPU SIMD and GPU 2-tool MCP coprocessor (`cf10-agent`) for multi-megabyte nested JSONL/CSV server log reduction (`large_file_reduce`), codebase regex/AST/secret scanning, multi-file PDF/OCR/DOCX/XLSX extraction, and `<100 KB` SQLite & Cloudflare D1 `UPSERT` SQL generation with zero cloud data egress.
 
 ### 🖥️ Command Line
 Run commands, capture output and otherwise interact with shells and command line tools.
