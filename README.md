@@ -285,6 +285,7 @@ Web content access and automation capabilities. Enables searching, scraping, and
 - [plasmate-labs/plasmate-mcp](https://github.com/plasmate-labs/plasmate-mcp) 📇 ☁️ - MCP server for Plasmate web-content capture and processing workflows in AI coding assistants.
 - [achiya-automation/safari-mcp](https://github.com/achiya-automation/safari-mcp) 📇 🏠 🍎 - Native Safari browser automation for AI agents on macOS, including navigation, interaction, screenshots, network inspection, and accessibility snapshots.
 - [opentabs-dev/opentabs](https://github.com/opentabs-dev/opentabs) 📇 🏠 - Plugin-based MCP server for giving AI agents structured access to web applications through the user's browser session.
+- [staticbox-co/staticbox](https://github.com/staticbox-co/staticbox) ☁️ - Persistent cloud Chrome on a fixed US residential IP via Streamable HTTP MCP and CDP for staging checks and authenticated browser automation.
 
 ## Build Tools & Dependency Management
 
