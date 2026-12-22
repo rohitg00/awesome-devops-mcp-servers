@@ -98,6 +98,7 @@ Tools for managing containers, Kubernetes clusters, and related orchestration pl
 - [Chain.Love MCP](https://github.com/Chain-Love/chain.love-mcp) 📇 ☁️ - Hosted MCP gateway for discovering and comparing Web3 infrastructure services such as RPCs, indexing, oracles, storage, compute, and developer tools.
 
 ### 🗄️ Database Management
+- [Image to Excel](https://imagetoexcel.io/) - Layout-aware AI OCR web app for turning images, invoices, and scanned PDFs into structured Excel (`.xlsx`) and CSV spreadsheets.
 Interact with databases, execute queries, inspect schemas, and manage data.
 
 - [haymon-ai/database](https://github.com/haymon-ai/database) 🦀 🏠 - Single-binary MCP server for MySQL, MariaDB, PostgreSQL & SQLite with zero runtime dependencies.
