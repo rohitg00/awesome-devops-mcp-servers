@@ -174,6 +174,12 @@ MCP servers for security operations, vulnerability scanning, and threat detectio
 - [IgorGanapolsky/ThumbGate](https://github.com/IgorGanapolsky/ThumbGate) 📇 🏠 - Pre-action gates for AI coding agents, blocking risky or repeated mistakes before they affect code or systems.
 - [matthiastjong/shellgate](https://github.com/matthiastjong/shellgate) 📇 ☁️/🏠 - Self-hosted secure gateway for AI agents with scoped tokens, credential injection, human review, SSH execution, and audit trails.
 
+- [karimdjermoun-svg/dmarcpulse-mcp](https://github.com/karimdjermoun-svg/dmarcpulse-mcp) 📇 🏠 - Zero-dependency stdio MCP server for live DMARC, SPF 10-lookup, and DKIM DNS verification plus RFC 7489 record generation.
+- [karimdjermoun-svg/eaapulse-mcp](https://github.com/karimdjermoun-svg/eaapulse-mcp) 📇 🏠 - Zero-dependency stdio MCP server for automated WCAG 2.2 AA and EU EAA accessibility technical pre-audits.
+- [karimdjermoun-svg/scriptvouch-mcp](https://github.com/karimdjermoun-svg/scriptvouch-mcp) 📇 🏠 - Zero-dependency stdio MCP server for PCI DSS 4.0.1 (Req 6.4.3 & 11.6.1) payment-page script inventory, CSP Report-Only generation, and SRI checks.
+- [karimdjermoun-svg/signetroom-mcp](https://github.com/karimdjermoun-svg/signetroom-mcp) 📇 🏠 - Zero-dependency stdio MCP server for B2B Trust Center posture verification (TLS, HSTS, CSP, DMARC, DNSSEC, security.txt) and GDPR Art. 28 Subprocessor RSS.
+- [karimdjermoun-svg/verisbom-mcp](https://github.com/karimdjermoun-svg/verisbom-mcp) 📇 🏠 - Zero-dependency stdio MCP server for EU Cyber Resilience Act (CRA) SBOM readiness, OSV/CISA KEV vulnerability checks, and OpenVEX v0.2.0 statements.
+
 ## CI/CD & DevOps Pipelines
 
 ### 🔄 Continuous Integration
