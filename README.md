@@ -308,7 +308,7 @@ Tools for collecting, querying, and analyzing metrics in DevOps environments.
 - [pab1it0/prometheus-mcp-server](https://github.com/pab1it0/prometheus-mcp-server) 🐍 ☁️ - A Model Context Protocol server that enables AI assistants to query and analyze Prometheus metrics through standardized interfaces.
 - [VictoriaMetrics-Community/mcp-victoriametrics](https://github.com/VictoriaMetrics-Community/mcp-victoriametrics) 🏎️ ☁️ - The implementation of Model Context Protocol (MCP) server for VictoriaMetrics. This provides access to your VictoriaMetrics instance and seamless integration with VictoriaMetrics APIs and documentation.
 - [Middleware MCP Server](https://github.com/middleware-labs/mcp-middleware) - MCP server for interacting with Middleware observability data, enabling AI assistants to query logs, metrics, traces, and infrastructure telemetry through standardized interfaces.
-- [redpeak-software/cardigauge-action](https://github.com/redpeak-software/cardigauge-action) 🐍 🏠 - Offline MIT read-only stdio MCP server, CLI, and GitHub Action for auditing OpenTelemetry, Prometheus, Datadog, and PromQL configs for high-cardinality metric cost traps before merge.
+- [redpeak-software/cardigauge-action](https://github.com/redpeak-software/cardigauge-action) 🐍 🏠 - Offline MIT read-only stdio MCP server and CLI for auditing PromQL/YAML `expr` rules and Go, Python, and JavaScript OpenTelemetry, Prometheus, and Datadog metric instrumentation for high-cardinality cost traps.
 
 ### 📱 Social Media Monitoring
 Tools for monitoring social media platforms and extracting data.
