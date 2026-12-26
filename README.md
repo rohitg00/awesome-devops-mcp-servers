@@ -173,7 +173,7 @@ MCP servers for security operations, vulnerability scanning, and threat detectio
 - [ExposureGuard/exposureguard-mcp](https://github.com/ExposureGuard/exposureguard-mcp) 🐍 ☁️ 🍎 🪟 🐧 - Domain security scanning MCP server for SPF, DMARC, SSL, headers, DNSSEC, and open-port checks with remediation guidance.
 - [IgorGanapolsky/ThumbGate](https://github.com/IgorGanapolsky/ThumbGate) 📇 🏠 - Pre-action gates for AI coding agents, blocking risky or repeated mistakes before they affect code or systems.
 - [matthiastjong/shellgate](https://github.com/matthiastjong/shellgate) 📇 ☁️/🏠 - Self-hosted secure gateway for AI agents with scoped tokens, credential injection, human review, SSH execution, and audit trails.
-- [NGrey9/certcliff-2027](https://github.com/NGrey9/certcliff-2027) 📇 🏠 - Zero-dependency stdio MCP server for auditing X.509 TLS certificate chains and Kubernetes cert-manager manifests against CA/B Forum SC-081v3 100-day limits and Chrome 164 CA distrust.
+- [NGrey9/certcliff-2027](https://github.com/NGrey9/certcliff-2027) 📇 🏠 - Zero-dependency stdio MCP server for auditing X.509 PEM certificate chains, JSON inventories, and ACME remediation plans (with companion CLI for Kubernetes cert-manager manifests) against CA/B Forum SC-081v3 100-day limits and Chrome 164 CA distrust.
 
 ## CI/CD & DevOps Pipelines
 
