@@ -173,6 +173,7 @@ MCP servers for security operations, vulnerability scanning, and threat detectio
 - [ExposureGuard/exposureguard-mcp](https://github.com/ExposureGuard/exposureguard-mcp) 🐍 ☁️ 🍎 🪟 🐧 - Domain security scanning MCP server for SPF, DMARC, SSL, headers, DNSSEC, and open-port checks with remediation guidance.
 - [IgorGanapolsky/ThumbGate](https://github.com/IgorGanapolsky/ThumbGate) 📇 🏠 - Pre-action gates for AI coding agents, blocking risky or repeated mistakes before they affect code or systems.
 - [matthiastjong/shellgate](https://github.com/matthiastjong/shellgate) 📇 ☁️/🏠 - Self-hosted secure gateway for AI agents with scoped tokens, credential injection, human review, SSH execution, and audit trails.
+- [NeuramanceHQ/neuramance-verify-cli](https://github.com/NeuramanceHQ/neuramance-verify-cli) 🐍 ☁️ 🏠 - Deterministic US federal compliance & regulatory verification MCP server (OFAC/BIS sanctions, HHS OIG LEIE/NPI, SEC EDGAR XBRL, openFDA recalls, eCFR) with canonical SHA-256 audit receipts and hosted Streamable HTTP endpoint (`https://verify.neuramance.com/mcp`).
 
 ## CI/CD & DevOps Pipelines
 
