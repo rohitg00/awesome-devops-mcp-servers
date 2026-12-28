@@ -175,6 +175,7 @@ MCP servers for security operations, vulnerability scanning, and threat detectio
 - [matthiastjong/shellgate](https://github.com/matthiastjong/shellgate) 📇 ☁️/🏠 - Self-hosted secure gateway for AI agents with scoped tokens, credential injection, human review, SSH execution, and audit trails.
 
 ## CI/CD & DevOps Pipelines
+- [litmiq/mcp-security-server](https://github.com/litmiq/mcp-security-server) ☁️ - Remote MCP server that statically scans public MCP server and AI agent repositories and grades them A+ to F.
 
 ### 🔄 Continuous Integration
 Tools for automating the integration of code changes and running tests.
