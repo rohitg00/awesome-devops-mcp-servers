@@ -90,6 +90,7 @@ Tools for managing containers, Kubernetes clusters, and related orchestration pl
 - [eniayomi/gcp-mcp](https://github.com/eniayomi/gcp-mcp) 📇 ☁️ - A Model Context Protocol server for Google Cloud Platform, enabling AI assistants to interact with GCP resources.
 
 #### Other Cloud Platforms
+- [BreezeDelegate/wisp-mcp](https://github.com/BreezeDelegate/wisp-mcp) 🐍 🏠 - Manage game servers hosted on a WISP panel: status, logs, files, console, power, backups and databases. Read-only until you allow changes.
 - [bright8192/esxi-mcp-server](https://github.com/bright8192/esxi-mcp-server) 🐍 ☁️ - A VMware ESXi/vCenter management server based on MCP (Model Control Protocol), providing simple REST API interfaces for virtual machine management.
 - [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) 🎖️ 📇 ☁️ - Integration with Cloudflare services including Workers, KV, R2, and D1.
 - [thunderboltsid/mcp-nutanix](https://github.com/thunderboltsid/mcp-nutanix) 🏎️ 🏠/☁️ - Go-based MCP Server for interfacing with Nutanix Prism Central resources.
