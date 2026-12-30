@@ -73,6 +73,7 @@ Tools for managing containers, Kubernetes clusters, and related orchestration pl
 #### AWS
 - [awslabs/mcp](https://github.com/awslabs/mcp) 🎖️ 🐍 ☁️ - Official AWS MCP server for interacting with AWS services using the Model Context Protocol. Enables AI assistants to manage AWS resources through natural language and programmatic interfaces.
 - [alexei-led/aws-mcp-server](https://github.com/alexei-led/aws-mcp-server) 🐍 ☁️ - A lightweight but powerful server that enables AI assistants to execute AWS CLI commands, use Unix pipes, and apply prompt templates for common AWS tasks in a safe Docker environment with multi-architecture support.
+- [gabhack/aws-finops-guard](https://github.com/gabhack/aws-finops-guard) 🐍 🏠 - Read-only AWS cloud and LLM/Bedrock FinOps waste auditor (unattached/gp2 EBS volumes, idle NAT Gateways, missing S3/DynamoDB VPC endpoints, oversized RDS, uncached LLM prompts) built on Python 3.10+ stdlib with zero external dependencies, Terraform HCL remediation patches, and SARIF 2.1.0 CI/CD output.
 
 #### Azure
 - [aaronsb/ado-mcp](https://github.com/aaronsb/ado-mcp) 📇 ☁️ - Azure DevOps MCP Server for integrating AI assistants with Azure DevOps services.
