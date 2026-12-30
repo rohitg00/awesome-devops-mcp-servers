@@ -335,6 +335,7 @@ Tools for monitoring application performance and infrastructure health.
 - [kame6493-del/mcp-diagnostics](https://github.com/kame6493-del/mcp-diagnostics) 📇 ☁️ - Website and server diagnostics MCP server for DNS, SSL, HTTP headers, security audits, WHOIS, and tech-stack detection.
 - [vdalhambra/siteaudit-mcp](https://github.com/vdalhambra/siteaudit-mcp) 🐍 ☁️ - URL audit MCP server for SEO, performance, accessibility, and security checks.
 - [Voidly](https://github.com/voidly-ai/mcp-server) 📇 ☁️ - MCP server for global network and censorship intelligence, useful for service-accessibility monitoring and blocking diagnostics.
+- [kfazon/webstarthub-audit-cli](https://github.com/kfazon/webstarthub-audit-cli) 📇 ☁️/🏠 - Zero-dependency 24-point website performance, SEO, SSL/security headers, SPF/DMARC, AI/GEO (`/llms.txt`) and 2026 EU/UK compliance audit MCP server (remote Streamable HTTP + local stdio), CLI & GitHub Action for CI/CD gates.
 
 ## Project & Service Management
 
