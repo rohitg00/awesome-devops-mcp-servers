@@ -134,6 +134,7 @@ Interact with Git repositories and version control platforms. Enables repository
 - [rog0x/mcp-git-tools](https://github.com/rog0x/mcp-git-tools) 📇 🏠 - Git log analysis, blame, diff viewer, branch management, and repository statistics.
 
 ### 🔒 Security
+- [kfazon/inmar-it-tools-cli](https://github.com/kfazon/inmar-it-tools-cli) 📇 ☁️ 🏠 🍎 🪟 🐧 - Zero-dependency Remote Streamable HTTP & local stdio MCP server, CLI, and GitHub Action for SMB IT security and continuity: live passive MX/SPF (RFC 7208 10-lookup counter)/DKIM/DMARC/Spamhaus ZEN RBL/MTA-STS e-mail audit, 3-2-1 backup RTO calculator, business Wi-Fi/POS planner, and EU NIS2 estimator.
 MCP servers for security operations, vulnerability scanning, and threat detection.
 
 - [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) ☕ 🏠 - A Model Context Protocol server for Ghidra that enables LLMs to autonomously reverse engineer applications. Provides tools for decompiling binaries, renaming methods and data, and listing methods, classes, imports, and exports.
