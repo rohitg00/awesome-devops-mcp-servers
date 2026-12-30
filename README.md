@@ -197,7 +197,7 @@ Tools for providing visibility across the entire DevOps lifecycle.
 - [gofireflyio/firefly-mcp](https://github.com/gofireflyio/firefly-mcp) 🎖️ 📇 ☁️ - Integrates, discovers, manages, and codifies cloud resources with [Firefly](https://firefly.ai).
 
 ### 👨‍💻 Code Execution
-- [apenugon/chronovm](https://github.com/apenugon/chronovm) 🎖️ ☁️ - Remote MCP server (`https://chronovm.com/mcp`) for forkable bare-metal Linux 6.12 KVM microVMs (~2 ms RAM+disk forks, 3-way swarm merge, Tier-0 Wasm isolates, live zero-reboot scaling, and $0/hr HITL freeze).
+- [apenugon/chronovm](https://github.com/apenugon/chronovm) 🎖️ 🦀 📇 ☁️ - Remote MCP server (`https://chronovm.com/mcp`) for forkable bare-metal Linux 6.12 KVM microVMs (~2 ms RAM+disk forks, 3-way swarm merge, Tier-0 Wasm isolates, live zero-reboot scaling, and $0/hr HITL freeze).
 Code execution servers. Allow LLMs to execute code in a secure environment.
 
 - [pydantic/pydantic-ai/mcp-run-python](https://github.com/pydantic/pydantic-ai/tree/main/packages/mcp-run-python) 🐍 🏠- Run Python code in a secure sandbox via MCP tool calls
