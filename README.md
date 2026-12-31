@@ -297,6 +297,8 @@ Tools for analyzing and managing project dependencies across build systems.
 - [lunacompsia-oss/mcp-server-license](https://github.com/lunacompsia-oss/mcp-server-license) 📇 ☁️ 🏠 🍎 🪟 🐧 - Check license types, SPDX compliance, compatibility matrices, and risk classification for open-source dependencies.
 - [tersePrompts/jarp-mcp](https://github.com/tersePrompts/jarp-mcp) 📇 ☕ 🏠 - Java Archive Reader Protocol - MCP server that gives AI agents X-ray vision into compiled Java code. Enables decompiling and analyzing Java classes directly from Maven/Gradle dependencies using bundled CFR decompiler with zero-setup installation.
 
+- **[NEUROBOY 9B MCP](https://github.com/neuroboy-ai/neuroboy-mcp)** - Zero-key Streamable HTTP (`https://neuroboy.ai/mcp`) and stdio MCP server with live OSV.dev/RustSec CVE vulnerability auditing, crates.io/PyPI/npm package registry verification, GitHub repo metadata, and a Systems Dev specialist cartridge (`DEV-02`).
+
 ## Monitoring & Observability
 
 ### 📊 Metrics & Monitoring
