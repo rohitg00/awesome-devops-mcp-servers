@@ -354,6 +354,8 @@ Tools for managing projects, issues, and workflows.
 Tools for managing web publishing platforms and CMS-backed services.
 - [mvtandas/wp-cli-mcp](https://github.com/mvtandas/wp-cli-mcp) 📇 🏠 - WordPress management MCP server built on WP-CLI for themes, plugins, posts, menus, users, database operations, and scaffolding.
 
+- **[WareRushAI](https://warerushai.com)** - Official OAuth 2.1 Remote MCP Server (`com.warerushai/warerushai`) for European e-commerce ERP/WMS automation across 30+ webshops and 165+ Mirakl marketplaces.
+
 ## AI Agent Infrastructure
 
 ### 🧠 Memory & Context
