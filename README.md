@@ -188,6 +188,7 @@ Tools for automating the integration of code changes and running tests.
 Tools specifically designed for mobile application CI/CD pipelines.
 
 - [stefanoamorelli/codemagic-mcp](https://github.com/stefanoamorelli/codemagic-mcp) 🐍 ☁️ - Codemagic CI/CD MCP Server for mobile app CI/CD pipeline management.
+- [adanuk231/phoneonpc-mcp](https://github.com/adanuk231/phoneonpc-mcp) 🎖️ 🪟 ☁️ 🏠 - Real-device iPhone, iPad, and Android QA and UI automation MCP server (41 tools: screenshot, tap, type, gestures, screen recording) on Windows via AirPlay, Bluetooth HID, and ADB. Hosted OAuth 2.1 endpoint and docs at [phoneonpc.com/docs/mcp](https://phoneonpc.com/docs/mcp).
 
 ### 🔄 DevOps Visibility
 Tools for providing visibility across the entire DevOps lifecycle.
