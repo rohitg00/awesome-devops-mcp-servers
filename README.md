@@ -213,6 +213,7 @@ Tools for testing, fault injection, and resilience validation.
 - [rog0x/mcp-testing-tools](https://github.com/rog0x/mcp-testing-tools) 📇 🏠 - Unit test generation, coverage analysis, test planning, fixture generation, and mutation testing suggestions.
 - [rog0x/mcp-perf-tools](https://github.com/rog0x/mcp-perf-tools) 📇 🏠 - Benchmarking, profiling, memory analysis, CPU analysis, and load testing.
 - [rog0x/mcp-log-tools](https://github.com/rog0x/mcp-log-tools) 📇 🏠 - Log parsing, pattern detection, error extraction, log statistics, and anomaly detection.
+- [wcagdoc/wcagdoc-mcp](https://github.com/wcagdoc/wcagdoc-mcp) 🎖️ ☁️ - Deterministic PDF/UA-1 (ISO 14289-1) and WCAG 2.2 AA PDF accessibility CI auditing (veraPDF 1.30 + 240-DPI pixel contrast X-Ray + `p4a_test_*` zero-credit CI sandbox) and remediation over Streamable HTTP MCP (`https://wcagdoc.com/mcp`).
 
 ### 🤖 Coding Agents
 Full coding agents that enable LLMs to read, edit, and execute code and solve general programming tasks completely autonomously.
