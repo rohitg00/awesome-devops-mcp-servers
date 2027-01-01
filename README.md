@@ -73,6 +73,7 @@ Tools for managing containers, Kubernetes clusters, and related orchestration pl
 #### AWS
 - [awslabs/mcp](https://github.com/awslabs/mcp) 🎖️ 🐍 ☁️ - Official AWS MCP server for interacting with AWS services using the Model Context Protocol. Enables AI assistants to manage AWS resources through natural language and programmatic interfaces.
 - [alexei-led/aws-mcp-server](https://github.com/alexei-led/aws-mcp-server) 🐍 ☁️ - A lightweight but powerful server that enables AI assistants to execute AWS CLI commands, use Unix pipes, and apply prompt templates for common AWS tasks in a safe Docker environment with multi-architecture support.
+- [KOLAYDER69/veselo-ai](https://github.com/KOLAYDER69/veselo-ai) 📇 ☁️ - Hosted OAuth 2.1 remote MCP server (`https://veselo.ai/mcp`) exposing 13 multimodal AI tools (306+ LLMs, semantic rerank, STT, TTS, image, video) with zero static API keys.
 
 #### Azure
 - [aaronsb/ado-mcp](https://github.com/aaronsb/ado-mcp) 📇 ☁️ - Azure DevOps MCP Server for integrating AI assistants with Azure DevOps services.
