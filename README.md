@@ -173,7 +173,7 @@ MCP servers for security operations, vulnerability scanning, and threat detectio
 - [ExposureGuard/exposureguard-mcp](https://github.com/ExposureGuard/exposureguard-mcp) 🐍 ☁️ 🍎 🪟 🐧 - Domain security scanning MCP server for SPF, DMARC, SSL, headers, DNSSEC, and open-port checks with remediation guidance.
 - [IgorGanapolsky/ThumbGate](https://github.com/IgorGanapolsky/ThumbGate) 📇 🏠 - Pre-action gates for AI coding agents, blocking risky or repeated mistakes before they affect code or systems.
 - [matthiastjong/shellgate](https://github.com/matthiastjong/shellgate) 📇 ☁️/🏠 - Self-hosted secure gateway for AI agents with scoped tokens, credential injection, human review, SSH execution, and audit trails.
-- [gavin1995hitchen-eng/accessledger-cli](https://github.com/gavin1995hitchen-eng/accessledger-cli) 🐍 🏠 🍎 🪟 🐧 - Zero-dependency, read-only Python 3.10+ stdio MCP server for SOC 2 and ISO/IEC 27001:2022 quarterly access reviews. Normalizes GitHub, AWS IAM, Google Workspace, and Slack exports into deterministic CSVs with `manifest.json` and `SHA256SUMS.txt` verification (MIT; operational utility only, not an attestation).
+- [gavin1995hitchen-eng/accessledger-cli](https://github.com/gavin1995hitchen-eng/accessledger-cli) 🐍 🏠 🍎 🪟 🐧 - Zero-dependency, read-only Python 3.10+ stdio MCP server for SOC 2 and ISO/IEC 27001:2022 quarterly access reviews. Extracts live GitHub and AWS IAM bundles (plus offline dry-run fixtures) with `manifest.json` and `SHA256SUMS.txt` verification; companion CLI also normalizes Google Workspace and Slack CSVs (MIT; operational utility only, not an attestation).
 
 ## CI/CD & DevOps Pipelines
 
