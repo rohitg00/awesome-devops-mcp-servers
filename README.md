@@ -370,6 +370,7 @@ Tools for persistent memory, context management, and knowledge retention for AI 
 ### 💰 API Cost Management
 Tools for tracking and comparing model/API pricing for AI-agent workloads.
 - [benbencodes/llm-prices](https://github.com/benbencodes/llm-prices) 🐍 🏠 - Zero-dependency Python CLI, library, and MCP server for calculating and comparing LLM API costs across major providers.
+- [Code-T/ai-coding-quotas (WhenReset MCP)](https://www.tsalon.tech/en/mcp/) ☁️ - Zero-auth Streamable HTTP MCP server (`https://www.tsalon.tech/api/reset/mcp`) for tracking live AI coding quota resets (Claude, Codex, Grok, Gemini), 5-hour rolling window recovery times, and monthly LLM API + prompt-cache cost estimates.
 
 ## Frameworks
 
