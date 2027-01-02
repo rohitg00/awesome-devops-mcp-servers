@@ -174,6 +174,8 @@ MCP servers for security operations, vulnerability scanning, and threat detectio
 - [IgorGanapolsky/ThumbGate](https://github.com/IgorGanapolsky/ThumbGate) 📇 🏠 - Pre-action gates for AI coding agents, blocking risky or repeated mistakes before they affect code or systems.
 - [matthiastjong/shellgate](https://github.com/matthiastjong/shellgate) 📇 ☁️/🏠 - Self-hosted secure gateway for AI agents with scoped tokens, credential injection, human review, SSH execution, and audit trails.
 
+- [Liebreich-Software/liebreich-mcp-compliance](https://github.com/Liebreich-Software/liebreich-mcp-compliance) 📇 ☁️/🏠 - 15 deterministic EU compliance, security & B2B verification MCP tools (EU CRA Art. 14 / ENISA EUVD + CISA KEV/EPSS CVE triage, NIS2/DORA KYB, SPF/DMARC/TLS audit, WCAG 2.2/BFSG, GDPR trackers, XRechnung 3.0.2 / ZUGFeRD 2.3 EN 16931 validation & Ed25519 cryptographic attestations). Remote Streamable HTTP or `npx liebreich-mcp-compliance mcp`.
+
 ## CI/CD & DevOps Pipelines
 
 ### 🔄 Continuous Integration
